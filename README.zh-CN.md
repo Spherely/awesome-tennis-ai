@@ -1,0 +1,172 @@
+<p align="center"><img src="assets/banner.svg" alt="Awesome Tennis AI Banner" width="100%"/></p>
+
+# Awesome Tennis AI（网球 AI 全景开源索引）
+
+> 经真实 HTTP 与官方元数据逐项核验的网球 AI 开源索引：覆盖消费级 AI 网球应用、智慧球场、智能发球机、开源 CV 视觉模型、公开数据集与里程碑论文。
+
+**核验基准日：2026-12-04 · 仅收录一手官方源 · CC BY 4.0（数据与文档）/ MIT（脚本、Schema 与 Agent Skill）**
+
+[English](README.md) · **简体中文** · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [Español](README.es.md) · [한국어](README.ko.md)
+
+## 目录导航
+
+- [1. 消费级网球 AI 应用与视频复盘工具](#consumer-apps) (18)
+- [2. 智慧球场与电子司线（ELC）硬件系统](#smart-courts) (5)
+- [3. 智能 AI 发球机与联网训练设备](#ball-machines) (7)
+- [4. 开源计算机视觉模型与完整推理管线](#open-source-cv) (13)
+- [5. 开源数据集与评测基准](#datasets) (7)
+- [6. 核心学术论文与技术里程碑](#papers) (14)
+- [7. 数据分析平台与配套开源仓库](#analytics-ecosystem) (6)
+
+## 工程实践与选型指南
+
+- [单目网球计算机视觉（CV）管线架构指南](docs/tennis-cv-pipeline-architecture.md)
+- [消费级网球 AI 应用、智能球场与发球机选型指南](docs/consumer-tennis-ai-selection-guide.md)
+- [网球开源数据集与统一评测基准指南](docs/open-datasets-and-evaluation-benchmarks.md)
+- [AI Agent 检索技能（tennis-ai-researcher）](skills/tennis-ai-researcher/SKILL.md)
+
+## 小球圈（Spherely）互动专区与姊妹开源库
+
+- [网球 AI 应用对比指南（playspherely.com 中文版）](https://www.playspherely.com/zh-hans/guides/best-tennis-ai-apps/)
+- [小球圈 3D 光学动捕网球战术板（在线互动）](https://www.playspherely.com/zh-hans/tactics/)
+- [姊妹仓库：Spherely/awesome-tennis-tactics（20 套网球单双打战术库）](https://github.com/Spherely/awesome-tennis-tactics)
+- [小球圈 App 网球 AI 教练与自动回合剪辑](https://www.playspherely.com/zh-hans/tennis/ai-coach/)
+
+---
+
+<a id="consumer-apps"></a>
+
+## 1. 消费级网球 AI 应用与视频复盘工具
+
+涵盖回合自动去无效时间剪辑、动作生物力学评分、比赛记分统计与穿线器材记录的手机及桌面工具。
+
+| 项目 / 产品 | 类型 | 授权 / 模式 | 星标 / 编号 | 事实说明 |
+| :--- | :--- | :--- | :--- | :--- |
+| [Spherely](https://www.playspherely.com/tennis/ai-coach/) | `mobile-app` | freemium · Proprietary | — | Cross-platform mobile app for automatic dead-time rally editing, AI stroke technique feedback, match logging, and 3D tactics companion drills. |
+| [SwingVision](https://swing.vision/) | `mobile-app` | freemium · Proprietary | — | Single-camera mobile AI match tracker providing real-time line challenges, automated video highlights, shot speed estimation, and bounce heatmaps. |
+| [AceCue](https://acecue.app/) | `mobile-app` | freemium · Proprietary | — | Mobile AI tennis coaching app focusing on 10-point stroke scoring, swing checkpoint diagnostics, and corrective practice drills from short clips. |
+| [FormCourt](https://formcourt.com/) | `mobile-app` | freemium · Proprietary | — | On-device iPhone biomechanical stroke analyzer evaluating 31 technique checkpoints across serves and groundstrokes without uploading raw video. |
+| [OnForm](https://onform.com/) | `mobile-app` | freemium · Proprietary | — | Video coaching platform with AI auto-detect clip trimming, skeleton overlays, side-by-side frame review, and coach-to-player messaging. |
+| [ShadowSwing](https://shadowswing.app/) | `mobile-app` | freemium · Proprietary | — | Off-court sensor and motion-assisted shadow swing training app for practicing swing rhythm, preparation cues, and timing patterns. |
+| [TennisCaddy](https://tenniscaddy.app/) | `mobile-app` | freemium · Proprietary | — | Player utility app centered on stringing history, racket setup logs, match result tracking, and equipment lifecycle management. |
+| [TennisKeeper](https://www.tenniskeeperapp.com/) | `mobile-app` | freemium · Proprietary | — | Match scoring, Apple Watch stroke and heart-rate tracking, gear tension reminders, and seasonal opponent history analytics. |
+| [SpinTip](https://spintip.com/) | `mobile-app` | freemium · Proprietary | — | Automated match video breakdown and analytics tool generating rally cuts, ball placement charts, and match statistics. |
+| [Ten-Fifty5](https://www.ten-fifty5.com/) | `mobile-app` | freemium · Proprietary | — | Tennis video and analytics platform built around point tagging, highlight reel generation, and tactical match statistics. |
+| [TennisCut](https://www.tenniscut.com/) | `web-platform` | commercial · Proprietary | — | Automated dead-time removal tool focused on trimming idle periods between points out of full match recordings. |
+| [Velox](https://velox.daocongthanh.com/) | `mobile-app` | freemium · Proprietary | — | Apple-ecosystem tennis video utility for automatic dead-time trimming and streamlined court recording review. |
+| [Courtix AI](https://courtix.ai/) | `web-platform` | commercial · Proprietary | — | AI stroke and tactical video analysis platform offering automated shot breakdown and biomechanics metrics for players and coaches. |
+| [SaveMyPlay](https://savemyplay.com/) | `web-platform` | commercial · Proprietary | — | Automated multi-camera court recording, live streaming, and highlight compilation platform adopted by clubs and college programs. |
+| [Dartfish](https://www.dartfish.com/) | `desktop-tool` | commercial · Proprietary | — | Pro video analysis and live match-tagging suite used by academies and federations for synchronized stroke comparison and tactical playlists. |
+| [Kinovea](https://www.kinovea.org/) | `desktop-tool` | open-source · GPL-2.0 | — | Free open-source 2D sports motion-analysis application featuring frame-by-frame playback, angle protractors, chronometers, and trajectory tracking. |
+| [Tennis Analytics (VS Sports)](https://www.vssports.us/tennis/) | `web-platform` | commercial · Proprietary | — | Tournament and collegiate match video charting and tactical intelligence platform delivering point-by-point playlists and opponent tendencies. |
+| [Tennisytics](https://www.tennisytics.com/) | `mobile-app` | freemium · Proprietary | — | Match statistics and charting application helping competitive players and junior parents track unforced errors, serve percentages, and momentum. |
+
+<a id="smart-courts"></a>
+
+## 2. 智慧球场与电子司线（ELC）硬件系统
+
+结合高速光学多机位与声学阵列麦克风的场端系统，提供自动判界、落点追踪与发球速度/旋转测量。
+
+| 项目 / 产品 | 类型 | 授权 / 模式 | 星标 / 编号 | 事实说明 |
+| :--- | :--- | :--- | :--- | :--- |
+| [Hawk-Eye Innovations](https://www.hawkeyeinnovations.com/) | `smart-court` | commercial · Proprietary | — | Multi-camera high-frame-rate optical triangulation system serving as the global tour standard for electronic line calling (ELC Live) and ball tracking. |
+| [PlaySight SmartCourt](https://playsight.com/) | `smart-court` | commercial · Proprietary | — | Fixed multi-camera connected court system providing automated line challenges (PlayFair), multi-angle match capture, streaming, and tactical analytics. |
+| [Wingfield](https://www.wingfield.io/) | `smart-court` | commercial · Proprietary | — | Net-post optical smart-court terminal delivering speed, spin, placement analytics, automated VAR line checks, and verified rating match validation. |
+| [Baseline Vision](https://www.baselinevision.com/) | `smart-court` | commercial · Proprietary | — | Portable and fixed computer-vision court unit offering real-time audio/LED line calls, target drills, and instant mobile match stats. |
+| [Zenniz](https://zenniz.com/) | `smart-court` | commercial · Proprietary | — | Interactive smart court combining high-speed optical cameras with acoustic microphone arrays for line calling, bounce velocity, and on-court display drills. |
+
+<a id="ball-machines"></a>
+
+## 3. 智能 AI 发球机与联网训练设备
+
+支持视觉自适应喂球、App 多区域编程与击球节奏训练的智能发球机生态（常与手机 AI 剪辑复盘配套使用）。
+
+| 项目 / 产品 | 类型 | 授权 / 模式 | 星标 / 编号 | 事实说明 |
+| :--- | :--- | :--- | :--- | :--- |
+| [PongBot](https://store.pongbotsports.com/) | `ball-machine` | hardware · Proprietary | — | App-connected robotic tennis ball machine line (Pace / Omni series) supporting multi-zone sequences, radar sensing, and programmable drill plans. |
+| [LumiStar](https://lumistar.ai/) | `ball-machine` | hardware · Proprietary | — | Vision-equipped AI tennis robot capable of tracking player court positioning to feed adaptive rally patterns rather than fixed intervals. |
+| [Tenniix](https://tenniix.ai/) | `ball-machine` | hardware · Proprietary | — | Portable AI-guided tennis ball launcher using camera-based tracking and smart wristband controls for dynamic player-responsive drills. |
+| [Acemate](https://www.acematetennis.com/) | `ball-machine` | hardware · Proprietary | — | Autonomous wheeled tennis rally robot designed to detect incoming ball trajectories, move into position, catch, and return live rally shots. |
+| [Aceii](https://aceiilab.com/) | `ball-machine` | hardware · Proprietary | — | Smart tennis training launcher featuring modular feed presets, spin variation, and mobile companion drill scheduling. |
+| [Hydrogen Sports Proton](https://www.hydrogensports.com/) | `ball-machine` | hardware · Proprietary | — | Lightweight compact ball machine controlled via mobile app with target-court grid programming for speed, topspin/backspin, and placement. |
+| [Slinger](https://slingerbag.com/) | `ball-machine` | hardware · Proprietary | — | Portable wheel-mounted tennis ball launcher and equipment bag widely paired with external mobile video coaching and auto-editing apps. |
+
+<a id="open-source-cv"></a>
+
+## 4. 开源计算机视觉模型与完整推理管线
+
+围绕 TrackNet 系列、WASB-SBDT 小球追踪、球场关键点标定与 3D 动作模仿的 GitHub 开源项目（均已实测星标与协议）。
+
+| 项目 / 产品 | 类型 | 授权 / 模式 | 星标 / 编号 | 事实说明 |
+| :--- | :--- | :--- | :--- | :--- |
+| [ArtLabss/tennis-tracking](https://github.com/ArtLabss/tennis-tracking) | `cv-pipeline` | open-source · Unlicense | 726★ | Popular open-source monocular Python pipeline combining court keypoint estimation, player detection, TrackNet ball tracking, and bounce logic. |
+| [nv-tlabs/vid2player3d](https://github.com/nv-tlabs/vid2player3d) | `cv-pipeline` | open-source · Custom / Research | 349★ | NVIDIA and Stanford official implementation learning physically simulated 3D tennis skills and rally policies from broadcast match videos. |
+| [qaz812345/TrackNetV3](https://github.com/qaz812345/TrackNetV3) | `cv-model` | open-source · MIT-style / Custom | 342★ | Official TrackNetV3 implementation adding estimated background frames, mixup augmentations, and trajectory rectification for occluded sports balls. |
+| [yastrebksv/TrackNet](https://github.com/yastrebksv/TrackNet) | `cv-model` | open-source · Unspecified | 259★ | Clean PyTorch TrackNet implementation and bounce classifier training setup tailored for monocular tennis broadcast footage. |
+| [nttcom/WASB-SBDT](https://github.com/nttcom/WASB-SBDT) | `cv-model` | open-source · MIT | 213★ | Official BMVC 2023 Widely Applicable Strong Baseline for Sports Ball Detection and Tracking, benchmarked across tennis and four additional sports. |
+| [alenzenx/TrackNetV3](https://github.com/alenzenx/TrackNetV3) | `cv-model` | open-source · MIT | 166★ | Attention-augmented TrackNet architecture exploring CBAM attention blocks and multi-frame fusion on high-speed ball tracking benchmarks. |
+| [TrackNetV4/TrackNetV4](https://github.com/TrackNetV4/TrackNetV4) | `cv-model` | open-source · MIT | 119★ | Official TrackNetV4 codebase introducing learnable motion attention maps fusion to improve tiny fast-moving ball localization under motion blur. |
+| [MaximeBataille/tennis_tracking](https://github.com/MaximeBataille/tennis_tracking) | `cv-pipeline` | open-source · Unspecified | 119★ | Modular computer-vision tennis pipeline combining player detection, court line fitting, TrackNet ball heatmaps, and minimap projection. |
+| [ameynarwadkar/Tennis-Analysis-System](https://github.com/ameynarwadkar/Tennis-Analysis-System) | `cv-pipeline` | open-source · Apache-2.0 | 96★ | End-to-end YOLOv8 player tracker, fine-tuned ball detector, and ResNet50 court keypoint regressor computing speeds and mini-court maps. |
+| [HarshTomar1234/Tennis-Vision](https://github.com/HarshTomar1234/Tennis-Vision) | `cv-pipeline` | open-source · MIT | 92★ | MIT-licensed computer-vision match analyzer detecting court boundaries, player motion, ball speed, and annotated broadcast overlays. |
+| [gchlebus/tennis-court-detection](https://github.com/gchlebus/tennis-court-detection) | `cv-model` | open-source · BSD-3-Clause | 65★ | Classical geometric computer-vision algorithm for fully automatic tennis court line segmentation, Hough candidates, and homography fitting. |
+| [AnInsomniacy/tracknet-series-pytorch](https://github.com/AnInsomniacy/tracknet-series-pytorch) | `cv-model` | open-source · Unspecified | 42★ | Unified PyTorch repository packaging multiple TrackNet family variants and pretrained weights for small fast sports object inference. |
+| [philippdubach/tennis-vision](https://github.com/philippdubach/tennis-vision) | `cv-pipeline` | open-source · MIT | 13★ | Broadcast tennis pipeline pairing F3ED shot event detection with scoreboard OCR and score-delta reconciliation to recover aces and faults. |
+
+<a id="datasets"></a>
+
+## 5. 开源数据集与评测基准
+
+包含职业击球逐拍库（Match Charting）、THETIS 3D 骨骼动作库、TenniSet、F3Set 时序事件与精确触地/触拍评测集。
+
+| 项目 / 产品 | 类型 | 授权 / 模式 | 星标 / 编号 | 事实说明 |
+| :--- | :--- | :--- | :--- | :--- |
+| [JeffSackmann/tennis_MatchChartingProject](https://github.com/JeffSackmann/tennis_MatchChartingProject) | `dataset` | open-source · CC-BY-NC-SA / Community | 462★ | Largest crowdsourced pro tennis shot-by-shot dataset detailing serve placement, shot types, court direction, net approaches, and error coding. |
+| [serve-and-volley/atp-world-tour-tennis-data](https://github.com/serve-and-volley/atp-world-tour-tennis-data) | `dataset` | open-source · Unspecified | 222★ | Historical Python collection scripts and structured CSV statistics scraped across ATP World Tour tournaments, rankings, and match stats. |
+| [TenniSet (HaydenFaulkner/Tennis)](https://github.com/HaydenFaulkner/Tennis) | `dataset` | open-source · MIT | 146★ | Annotated Olympic broadcast tennis video dataset featuring fine-grained temporal event tags, action labels, and player spatial benchmarks. |
+| [THETIS-dataset/dataset](https://github.com/THETIS-dataset/dataset) | `dataset` | open-source · Academic Research | 67★ | Three-dimensional Tennis Shots benchmark offering RGB, depth, silhouette masks, and 2D/3D skeletons across 12 shot classes and 55 players. |
+| [F3Set/F3Set](https://github.com/F3Set/F3Set) | `benchmark` | open-source · Academic Research | 24★ | ICLR 2025 fine-grained video event detection benchmark and F3ED baseline centered on fast, frequent rally action sequences including f3set-tennis. |
+| [jdpulgarin/Tennis-MoCap](https://github.com/jdpulgarin/Tennis-MoCap) | `dataset` | open-source · Custom Research | 13★ | 3D optical motion-capture stroke dataset collected from 17 competitive tennis players for kinematic comparison and stroke modeling. |
+| [David-dsv/tennis-bounce-hit-benchmark](https://github.com/David-dsv/tennis-bounce-hit-benchmark) | `benchmark` | open-source · CC-BY-4.0 / MIT | 1★ | Frame-exact monocular joint bounce and hit benchmark covering 345 labeled events across 8 tennis clips for strict contact-frame evaluation. |
+
+<a id="papers"></a>
+
+## 6. 核心学术论文与技术里程碑
+
+聚焦高速微小球体热图追踪、稠密微事件检测、3D 生物力学语言反馈及“广播视角迁移至手机场边视角”的前沿研究。
+
+| 项目 / 产品 | 类型 | 授权 / 模式 | 星标 / 编号 | 事实说明 |
+| :--- | :--- | :--- | :--- | :--- |
+| [TrackNet: A Deep Learning Network for Tracking High-speed and Tiny Objects in Sports Applications](https://arxiv.org/abs/1907.03698) | `paper` | open-source · Open-Access Paper | arXiv:1907.03698 | Foundational VGG/deconv multi-frame Gaussian heatmap network and labeled broadcast tennis dataset enabling single-camera tiny-ball tracking. |
+| [RGB Video Based Tennis Action Recognition Using a Deep Historical Long Short-Term Memory](https://arxiv.org/abs/1808.00845) | `paper` | open-source · Open-Access Paper | arXiv:1808.00845 | Early RGB stroke classification study introducing historical-state LSTM modeling evaluated on fine-grained THETIS tennis shot classes. |
+| [Vid2Player: Controllable Video Sprites that Behave and Appear like Professional Tennis Players](https://arxiv.org/abs/2008.04524) | `paper` | open-source · Open-Access Paper | arXiv:2008.04524 | SIGGRAPH paper synthesizing controllable pro tennis video sprites from broadcast footage to replay user-directed rallies and tactical matchups. |
+| [MonoTrack: Shuttle Trajectory Reconstruction from Monocular Badminton Video](https://arxiv.org/abs/2204.01899) | `paper` | open-source · Open-Access Paper | arXiv:2204.01899 | CVPRW architecture reconstructing 3D physics-informed ball/shuttle trajectories from a single uncalibrated camera; widely adapted to tennis. |
+| [TrackNetV3: Enhancing ShuttleCock Tracking with Augmentations and Trajectory Rectification](https://people.cs.nycu.edu.tw/~yushuen/data/TrackNetV3.pdf) | `paper` | open-source · Open-Access Paper | 2023 | ACM Multimedia Asia paper introducing background-frame conditioning, mixup augmentations, and masked inpainting rectification for occluded paths. |
+| [Widely Applicable Strong Baseline for Sports Ball Detection and Tracking (WASB-SBDT)](https://arxiv.org/abs/2311.05237) | `paper` | open-source · Open-Access Paper | arXiv:2311.05237 | BMVC 2023 high-resolution HRNet-style sports ball detection baseline setting competitive cross-sport benchmarks including tennis broadcast video. |
+| [Learning Physically Simulated Tennis Skills from Broadcast Videos (Vid2Player3D)](https://research.nvidia.com/labs/toronto-ai/vid2player3d/) | `paper` | open-source · Open-Access Paper | 2023 | SIGGRAPH 2023 hybrid low-level imitation and high-level control framework training 3D simulated players directly from noisy broadcast video. |
+| [Classification of Tennis Actions Using Deep Learning](https://arxiv.org/abs/2402.02545) | `paper` | open-source · Open-Access Paper | arXiv:2402.02545 | Systematic SlowFast and spatiotemporal deep-learning benchmark across 12 fine-grained stroke classes on the THETIS RGB/3D dataset. |
+| [TrackNetV4: Enhancing Fast Sports Object Tracking with Motion Attention Maps](https://arxiv.org/abs/2409.14543) | `paper` | open-source · Open-Access Paper | arXiv:2409.14543 | Fuses frame-difference cues via learnable motion attention maps on top of TrackNetV2/V3 backbones to recover fast blurry balls in tennis and badminton. |
+| [F3Set: Towards Analyzing Fast, Frequent, and Fine-grained Events from Videos](https://arxiv.org/abs/2504.08222) | `paper` | open-source · Open-Access Paper | arXiv:2504.08222 | ICLR 2025 formulation for sub-second frame-exact action spotting during fast rallies, introducing F3ED alongside the f3set-tennis benchmark. |
+| [Talking Tennis: Language Feedback from 3D Biomechanical Action Recognition](https://arxiv.org/abs/2510.03921) | `paper` | open-source · Open-Access Paper | arXiv:2510.03921 | Bridges 3D skeletal stroke recognition with LLM-generated coaching critiques, demonstrating structured biomechanical cues paired with natural language. |
+| [RacketVision: A Multiple Racket Sports Benchmark for Unified Ball and Racket Analysis](https://arxiv.org/abs/2511.17045) | `paper` | open-source · Open-Access Paper | arXiv:2511.17045 | Multi-sport unified benchmark evaluating joint ball tracking, racket localization, and multi-frame trackers (MS-TrackNetV3) across tennis and peers. |
+| [TrackNetV5: Residual-Driven Spatio-Temporal Refinement and Motion Direction Decoupling for Fast Object Tracking](https://arxiv.org/abs/2512.02789) | `paper` | open-source · Open-Access Paper | arXiv:2512.02789 | Introduces Motion Direction Decoupling (MDD) and a Transformer R-STR refinement head, advancing TrackNetV2 tennis F1 accuracy to 0.9859. |
+| [Can Event Detectors Leave the Broadcast Camera? Evidence from Tennis](https://arxiv.org/abs/2610.38042) | `paper` | open-source · Open-Access Paper | arXiv:2610.38042 | Studies domain-shift robustness when porting bounce and hit detectors trained on elevated TV broadcast angles down to amateur court-level phone cameras. |
+
+<a id="analytics-ecosystem"></a>
+
+## 7. 数据分析平台与配套开源仓库
+
+职业数据统计站、巡回赛 AI 分析平台、开源落点分类器及配套的网球战术库与 3D 交互演示工具。
+
+| 项目 / 产品 | 类型 | 授权 / 模式 | 星标 / 编号 | 事实说明 |
+| :--- | :--- | :--- | :--- | :--- |
+| [Tennis Abstract](https://www.tennisabstract.com/) | `analytics-tool` | free · Public Research Portal | — | Independent tennis statistics hub by Jeff Sackmann hosting ATP/WTA Elo ratings, shot-pattern splits, and Match Charting Project leaderboards. |
+| [Infosys ATP Tennis AI Platform](https://aws.amazon.com/blogs/media/how-infosys-reimagines-the-game-of-tennis-using-aws/) | `analytics-tool` | commercial · Proprietary | — | Enterprise tour intelligence architecture powering ATP PlayerZone tactical querying, MatchBeats win-momentum timelines, and AI commentary tools. |
+| [hikmatazimzade/tennis-ai](https://github.com/hikmatazimzade/tennis-ai) | `analytics-tool` | open-source · MIT | 69★ | Open-source ML ATP match outcome prediction toolkit benchmarking gradient boosting and neural models with an interactive prediction web interface. |
+| [glad94/infotennis](https://github.com/glad94/infotennis) | `analytics-tool` | open-source · MIT | 46★ | Python library and CLI utilities for acquiring and normalizing structured ATP Tour match statistics and player metadata. |
+| [kjfk/tennis-bounce-detector](https://huggingface.co/kjfk/tennis-bounce-detector) | `cv-model` | open-source · MIT | — | Scale-free HistGradientBoosting bounce classifier trained over TrackNet ball coordinate sequences hosted on Hugging Face. |
+| [Spherely/awesome-tennis-tactics](https://github.com/Spherely/awesome-tennis-tactics) | `open-companion` | open-source · CC-BY-4.0 / MIT | — | Twin open-source repository cataloging 20 tennis singles & doubles patterns, 2D SVG court diagrams, coaching playbooks, and interactive 3D replay. |
+
+## 贡献规范与事实核验标准
+
+本仓库严守一手源核验原则：所有外部链接均为官方网站、GitHub 原始仓库、arXiv / CVF 论文或公开数据集源地址，不编造准确度排名，不标注易过时的货币价格标签。提交规范见 [CONTRIBUTING.md](CONTRIBUTING.md)，本地校验可运行 `node scripts/validate.mjs` 与 `node scripts/verify-links.mjs`。

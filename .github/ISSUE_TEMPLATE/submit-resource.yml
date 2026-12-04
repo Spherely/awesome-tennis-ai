@@ -1,0 +1,66 @@
+name: Submit a Tennis AI Resource
+description: Propose a primary-source app, computer-vision model, dataset, research paper, smart court, or AI ball machine for Awesome Tennis AI.
+title: "[Resource]: "
+labels: ["resource-submission", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for contributing to `Spherely/awesome-tennis-ai`! Every submission is checked against `schema/resource.schema.json` and verified for live primary-source accessibility before being included in the 6-language READMEs and `llms.txt`.
+  - type: input
+    id: name
+    attributes:
+      label: Resource Name
+      description: Official product, repository, dataset, or paper title.
+      placeholder: "e.g., WASB-SBDT"
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - consumer-apps (Consumer AI Tennis Apps & Coaching)
+        - smart-courts (Smart Courts & Optical / Acoustic ELC)
+        - ball-machines (Smart AI Ball Machines & Hardware)
+        - open-source-cv (Open-Source CV Models & Pipelines)
+        - datasets (Open Datasets & Benchmarks)
+        - papers (Landmark Research Papers)
+        - analytics-ecosystem (Analytics Platforms & Ecosystem)
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Primary Source URL
+      description: Official site, GitHub repository, arXiv/CVF paper, or Hugging Face URL.
+      placeholder: "https://github.com/..."
+    validations:
+      required: true
+  - type: dropdown
+    id: pricing_model
+    attributes:
+      label: Pricing / Access Model
+      options:
+        - open-source
+        - free
+        - freemium
+        - commercial
+        - hardware
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: License or Access Terms
+      description: SPDX identifier for code/data (e.g., MIT, Apache-2.0, BSD-3-Clause, Open-Access Paper, Proprietary).
+      placeholder: "e.g., MIT"
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Neutral Technical Summary
+      description: 1–2 factual sentences explaining capabilities, architecture, inputs/outputs, or court fit (no promotional hype or price quotes).
+    validations:
+      required: true
