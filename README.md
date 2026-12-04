@@ -30,6 +30,7 @@
 - [Best AI Tennis Apps Guide (playspherely.com)](https://www.playspherely.com/guides/best-tennis-ai-apps/)
 - [Interactive 3D Tennis Tactics Library (playspherely.com)](https://www.playspherely.com/tactics/)
 - [Twin Repository: Spherely/awesome-tennis-tactics](https://github.com/Spherely/awesome-tennis-tactics)
+- [Sister Repository: Spherely/awesome-badminton-ai (65 Verified Resources)](https://github.com/Spherely/awesome-badminton-ai)
 - [Spherely Tennis AI Coach Overview](https://www.playspherely.com/tennis/ai-coach/)
 
 ---

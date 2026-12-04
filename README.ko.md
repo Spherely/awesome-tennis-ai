@@ -30,6 +30,7 @@
 - [최고의 AI 테니스 앱 비교 가이드 (playspherely.com 한국어)](https://www.playspherely.com/ko/guides/best-tennis-ai-apps/)
 - [Spherely 3D 모션 캡처 테니스 전술 보드](https://www.playspherely.com/ko/tactics/)
 - [자매 저장소: Spherely/awesome-tennis-tactics](https://github.com/Spherely/awesome-tennis-tactics)
+- [자매 저장소: Spherely/awesome-badminton-ai (배드민턴 AI 65개)](https://github.com/Spherely/awesome-badminton-ai)
 - [Spherely 테니스 및 자동 랠리 편집 안내](https://www.playspherely.com/ko/tennis/)
 
 ---

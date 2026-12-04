@@ -30,6 +30,7 @@
 - [AI テニスアプリ比較ガイド（playspherely.com 日本語版）](https://www.playspherely.com/ja/guides/best-tennis-ai-apps/)
 - [Spherely 3D モーションキャプチャ戦術ボード](https://www.playspherely.com/ja/tactics/)
 - [姉妹リポジトリ：Spherely/awesome-tennis-tactics（テニス戦術ライブラリ）](https://github.com/Spherely/awesome-tennis-tactics)
+- [姉妹リポジトリ：Spherely/awesome-badminton-ai（バドミントン AI 索引）](https://github.com/Spherely/awesome-badminton-ai)
 - [Spherely テニスガイド＆自動ラリー編集](https://www.playspherely.com/ja/tennis/)
 
 ---

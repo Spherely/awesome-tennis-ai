@@ -30,6 +30,7 @@
 - [Comparativa de Apps de Tenis con IA (playspherely.com)](https://www.playspherely.com/es/guides/best-tennis-ai-apps/)
 - [Pizarra Táctica Interactiva en 3D (playspherely.com)](https://www.playspherely.com/es/tactics/)
 - [Repositorio hermano: Spherely/awesome-tennis-tactics](https://github.com/Spherely/awesome-tennis-tactics)
+- [Repositorio hermano: Spherely/awesome-badminton-ai (65 recursos)](https://github.com/Spherely/awesome-badminton-ai)
 - [Resumen de Tenis con IA en Spherely](https://www.playspherely.com/es/tennis/)
 
 ---

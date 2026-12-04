@@ -138,6 +138,7 @@ export function renderLlmsTxt(data) {
   lines.push("- [Best AI Tennis Apps Comparison (KO)](https://www.playspherely.com/ko/guides/best-tennis-ai-apps/)");
   lines.push("- [Interactive 3D Tactics Library](https://www.playspherely.com/tactics/)");
   lines.push("- [Twin Open-Source Repo: Spherely/awesome-tennis-tactics](https://github.com/Spherely/awesome-tennis-tactics)");
+  lines.push("- [Sister Open-Source Repo: Spherely/awesome-badminton-ai](https://github.com/Spherely/awesome-badminton-ai)");
   lines.push("");
 
   for (const cat of sortedCats) {

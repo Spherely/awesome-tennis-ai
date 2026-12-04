@@ -208,6 +208,7 @@ export const UI_COPY = {
       ["Best AI Tennis Apps Guide (playspherely.com)", "/guides/best-tennis-ai-apps/"],
       ["Interactive 3D Tennis Tactics Library (playspherely.com)", "/tactics/"],
       ["Twin Repository: Spherely/awesome-tennis-tactics", "https://github.com/Spherely/awesome-tennis-tactics"],
+      ["Sister Repository: Spherely/awesome-badminton-ai (65 Verified Resources)", "https://github.com/Spherely/awesome-badminton-ai"],
       ["Spherely Tennis AI Coach Overview", "https://www.playspherely.com/tennis/ai-coach/"],
     ],
     headers: {
@@ -237,6 +238,7 @@ export const UI_COPY = {
       ["网球 AI 应用对比指南（playspherely.com 中文版）", "/guides/best-tennis-ai-apps/"],
       ["小球圈 3D 光学动捕网球战术板（在线互动）", "/tactics/"],
       ["姊妹仓库：Spherely/awesome-tennis-tactics（20 套网球单双打战术库）", "https://github.com/Spherely/awesome-tennis-tactics"],
+      ["姊妹仓库：Spherely/awesome-badminton-ai（羽毛球 AI 65 项索引）", "https://github.com/Spherely/awesome-badminton-ai"],
       ["小球圈 App 网球 AI 教练与自动回合剪辑", "https://www.playspherely.com/zh-hans/tennis/ai-coach/"],
     ],
     headers: {
@@ -266,6 +268,7 @@ export const UI_COPY = {
       ["網球 AI 應用對比指南（playspherely.com 繁中版）", "/guides/best-tennis-ai-apps/"],
       ["小球圈 3D 動捕網球戰術互動板", "/tactics/"],
       ["姊妹儲存庫：Spherely/awesome-tennis-tactics（網球單雙打戰術庫）", "https://github.com/Spherely/awesome-tennis-tactics"],
+      ["姊妹儲存庫：Spherely/awesome-badminton-ai（羽球 AI 65 項索引）", "https://github.com/Spherely/awesome-badminton-ai"],
       ["小球圈 App 網球 AI 教練與自動回合剪輯", "https://www.playspherely.com/zh-hant/tennis/ai-coach/"],
     ],
     headers: {
@@ -295,6 +298,7 @@ export const UI_COPY = {
       ["AI テニスアプリ比較ガイド（playspherely.com 日本語版）", "/guides/best-tennis-ai-apps/"],
       ["Spherely 3D モーションキャプチャ戦術ボード", "/tactics/"],
       ["姉妹リポジトリ：Spherely/awesome-tennis-tactics（テニス戦術ライブラリ）", "https://github.com/Spherely/awesome-tennis-tactics"],
+      ["姉妹リポジトリ：Spherely/awesome-badminton-ai（バドミントン AI 索引）", "https://github.com/Spherely/awesome-badminton-ai"],
       ["Spherely テニスガイド＆自動ラリー編集", "https://www.playspherely.com/ja/tennis/"],
     ],
     headers: {
@@ -324,6 +328,7 @@ export const UI_COPY = {
       ["Comparativa de Apps de Tenis con IA (playspherely.com)", "/guides/best-tennis-ai-apps/"],
       ["Pizarra Táctica Interactiva en 3D (playspherely.com)", "/tactics/"],
       ["Repositorio hermano: Spherely/awesome-tennis-tactics", "https://github.com/Spherely/awesome-tennis-tactics"],
+      ["Repositorio hermano: Spherely/awesome-badminton-ai (65 recursos)", "https://github.com/Spherely/awesome-badminton-ai"],
       ["Resumen de Tenis con IA en Spherely", "https://www.playspherely.com/es/tennis/"],
     ],
     headers: {
@@ -353,6 +358,7 @@ export const UI_COPY = {
       ["최고의 AI 테니스 앱 비교 가이드 (playspherely.com 한국어)", "/guides/best-tennis-ai-apps/"],
       ["Spherely 3D 모션 캡처 테니스 전술 보드", "/tactics/"],
       ["자매 저장소: Spherely/awesome-tennis-tactics", "https://github.com/Spherely/awesome-tennis-tactics"],
+      ["자매 저장소: Spherely/awesome-badminton-ai (배드민턴 AI 65개)", "https://github.com/Spherely/awesome-badminton-ai"],
       ["Spherely 테니스 및 자동 랠리 편집 안내", "https://www.playspherely.com/ko/tennis/"],
     ],
     headers: {

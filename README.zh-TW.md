@@ -30,6 +30,7 @@
 - [網球 AI 應用對比指南（playspherely.com 繁中版）](https://www.playspherely.com/zh-hant/guides/best-tennis-ai-apps/)
 - [小球圈 3D 動捕網球戰術互動板](https://www.playspherely.com/zh-hant/tactics/)
 - [姊妹儲存庫：Spherely/awesome-tennis-tactics（網球單雙打戰術庫）](https://github.com/Spherely/awesome-tennis-tactics)
+- [姊妹儲存庫：Spherely/awesome-badminton-ai（羽球 AI 65 項索引）](https://github.com/Spherely/awesome-badminton-ai)
 - [小球圈 App 網球 AI 教練與自動回合剪輯](https://www.playspherely.com/zh-hant/tennis/ai-coach/)
 
 ---

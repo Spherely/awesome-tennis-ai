@@ -32,6 +32,7 @@
 - [Best AI Tennis Apps Comparison (KO)](https://www.playspherely.com/ko/guides/best-tennis-ai-apps/)
 - [Interactive 3D Tactics Library](https://www.playspherely.com/tactics/)
 - [Twin Open-Source Repo: Spherely/awesome-tennis-tactics](https://github.com/Spherely/awesome-tennis-tactics)
+- [Sister Open-Source Repo: Spherely/awesome-badminton-ai](https://github.com/Spherely/awesome-badminton-ai)
 
 ## 1. Consumer AI Tennis Apps & Coaching Tools (18)
 - [Spherely](https://www.playspherely.com/tennis/ai-coach/) [freemium; Proprietary]: Cross-platform mobile app for automatic dead-time rally editing, AI stroke technique feedback, match logging, and 3D tactics companion drills.
