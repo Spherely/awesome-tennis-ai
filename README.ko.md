@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.svg" alt="Awesome Tennis AI Banner" width="100%"/></p>
+<p align="center"><img src="assets/banner.png" alt="Awesome Tennis AI Banner" width="100%"/></p>
 
 # Awesome Tennis AI (검증된 테니스 AI 오픈 레지스트리)
 

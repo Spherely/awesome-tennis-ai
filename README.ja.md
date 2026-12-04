@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.svg" alt="Awesome Tennis AI Banner" width="100%"/></p>
+<p align="center"><img src="assets/banner.png" alt="Awesome Tennis AI Banner" width="100%"/></p>
 
 # Awesome Tennis AI（テニス AI 検証済みオープン索引）
 

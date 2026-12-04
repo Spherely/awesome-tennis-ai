@@ -38,7 +38,7 @@ export function renderReadme(data, locale) {
   ).join(" · ");
 
   const lines = [];
-  lines.push(`<p align="center"><img src="assets/banner.svg" alt="Awesome Tennis AI Banner" width="100%"/></p>`);
+  lines.push(`<p align="center"><img src="assets/banner.png" alt="Awesome Tennis AI Banner" width="100%"/></p>`);
   lines.push("");
   lines.push(`# ${ui.title}`);
   lines.push("");
