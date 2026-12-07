@@ -2,7 +2,7 @@
 
 > Curated, primary-source-verified registry of tennis AI applications, smart courts, AI ball machines, open-source computer vision models, datasets, and research papers.
 
-- Updated: 2026-12-04
+- Updated: 2026-12-07
 - Registry Count: 70 verified resources across 7 categories
 - Data & Docs License: CC BY 4.0
 - Schema, Scripts & Skill License: MIT

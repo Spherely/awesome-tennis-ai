@@ -1,14 +1,42 @@
 {
   "version": "1.0.0",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-07",
   "categories": [
-    { "id": "consumer-apps", "slug": "consumer-ai-tennis-apps", "order": 1 },
-    { "id": "smart-courts", "slug": "smart-courts-and-elc", "order": 2 },
-    { "id": "ball-machines", "slug": "smart-ai-ball-machines", "order": 3 },
-    { "id": "open-source-cv", "slug": "open-source-cv-models-and-pipelines", "order": 4 },
-    { "id": "datasets", "slug": "open-datasets-and-benchmarks", "order": 5 },
-    { "id": "papers", "slug": "landmark-research-papers", "order": 6 },
-    { "id": "analytics-ecosystem", "slug": "analytics-platforms-and-companions", "order": 7 }
+    {
+      "id": "consumer-apps",
+      "slug": "consumer-ai-tennis-apps",
+      "order": 1
+    },
+    {
+      "id": "smart-courts",
+      "slug": "smart-courts-and-elc",
+      "order": 2
+    },
+    {
+      "id": "ball-machines",
+      "slug": "smart-ai-ball-machines",
+      "order": 3
+    },
+    {
+      "id": "open-source-cv",
+      "slug": "open-source-cv-models-and-pipelines",
+      "order": 4
+    },
+    {
+      "id": "datasets",
+      "slug": "open-datasets-and-benchmarks",
+      "order": 5
+    },
+    {
+      "id": "papers",
+      "slug": "landmark-research-papers",
+      "order": 6
+    },
+    {
+      "id": "analytics-ecosystem",
+      "slug": "analytics-platforms-and-companions",
+      "order": 7
+    }
   ],
   "resources": [
     {
@@ -19,7 +47,10 @@
       "type": "mobile-app",
       "pricingModel": "freemium",
       "license": "Proprietary",
-      "platforms": ["iOS", "Android"],
+      "platforms": [
+        "iOS",
+        "Android"
+      ],
       "verifiedAt": "2026-12-04",
       "summary": "Cross-platform mobile app for automatic dead-time rally editing, AI stroke technique feedback, match logging, and 3D tactics companion drills."
     },
@@ -31,7 +62,11 @@
       "type": "mobile-app",
       "pricingModel": "freemium",
       "license": "Proprietary",
-      "platforms": ["iOS", "iPadOS", "macOS"],
+      "platforms": [
+        "iOS",
+        "iPadOS",
+        "macOS"
+      ],
       "verifiedAt": "2026-12-04",
       "summary": "Single-camera mobile AI match tracker providing real-time line challenges, automated video highlights, shot speed estimation, and bounce heatmaps."
     },
@@ -43,7 +78,10 @@
       "type": "mobile-app",
       "pricingModel": "freemium",
       "license": "Proprietary",
-      "platforms": ["iOS", "Android"],
+      "platforms": [
+        "iOS",
+        "Android"
+      ],
       "verifiedAt": "2026-12-04",
       "summary": "Mobile AI tennis coaching app focusing on 10-point stroke scoring, swing checkpoint diagnostics, and corrective practice drills from short clips."
     },
@@ -55,7 +93,9 @@
       "type": "mobile-app",
       "pricingModel": "freemium",
       "license": "Proprietary",
-      "platforms": ["iOS"],
+      "platforms": [
+        "iOS"
+      ],
       "verifiedAt": "2026-12-04",
       "summary": "On-device iPhone biomechanical stroke analyzer evaluating 31 technique checkpoints across serves and groundstrokes without uploading raw video."
     },
@@ -67,7 +107,10 @@
       "type": "mobile-app",
       "pricingModel": "freemium",
       "license": "Proprietary",
-      "platforms": ["iOS", "Android"],
+      "platforms": [
+        "iOS",
+        "Android"
+      ],
       "verifiedAt": "2026-12-04",
       "summary": "Video coaching platform with AI auto-detect clip trimming, skeleton overlays, side-by-side frame review, and coach-to-player messaging."
     },
@@ -79,7 +122,10 @@
       "type": "mobile-app",
       "pricingModel": "freemium",
       "license": "Proprietary",
-      "platforms": ["iOS", "Android"],
+      "platforms": [
+        "iOS",
+        "Android"
+      ],
       "verifiedAt": "2026-12-04",
       "summary": "Off-court sensor and motion-assisted shadow swing training app for practicing swing rhythm, preparation cues, and timing patterns."
     },
@@ -91,7 +137,9 @@
       "type": "mobile-app",
       "pricingModel": "freemium",
       "license": "Proprietary",
-      "platforms": ["iOS"],
+      "platforms": [
+        "iOS"
+      ],
       "verifiedAt": "2026-12-04",
       "summary": "Player utility app centered on stringing history, racket setup logs, match result tracking, and equipment lifecycle management."
     },
@@ -103,7 +151,10 @@
       "type": "mobile-app",
       "pricingModel": "freemium",
       "license": "Proprietary",
-      "platforms": ["iOS", "watchOS"],
+      "platforms": [
+        "iOS",
+        "watchOS"
+      ],
       "verifiedAt": "2026-12-04",
       "summary": "Match scoring, Apple Watch stroke and heart-rate tracking, gear tension reminders, and seasonal opponent history analytics."
     },
@@ -115,7 +166,10 @@
       "type": "mobile-app",
       "pricingModel": "freemium",
       "license": "Proprietary",
-      "platforms": ["iOS", "Web"],
+      "platforms": [
+        "iOS",
+        "Web"
+      ],
       "verifiedAt": "2026-12-04",
       "summary": "Automated match video breakdown and analytics tool generating rally cuts, ball placement charts, and match statistics."
     },
@@ -127,7 +181,10 @@
       "type": "mobile-app",
       "pricingModel": "freemium",
       "license": "Proprietary",
-      "platforms": ["iOS", "Web"],
+      "platforms": [
+        "iOS",
+        "Web"
+      ],
       "verifiedAt": "2026-12-04",
       "summary": "Tennis video and analytics platform built around point tagging, highlight reel generation, and tactical match statistics."
     },
@@ -139,7 +196,11 @@
       "type": "web-platform",
       "pricingModel": "commercial",
       "license": "Proprietary",
-      "platforms": ["Web", "macOS", "Windows"],
+      "platforms": [
+        "Web",
+        "macOS",
+        "Windows"
+      ],
       "verifiedAt": "2026-12-04",
       "summary": "Automated dead-time removal tool focused on trimming idle periods between points out of full match recordings."
     },
@@ -151,7 +212,10 @@
       "type": "mobile-app",
       "pricingModel": "freemium",
       "license": "Proprietary",
-      "platforms": ["iOS", "macOS"],
+      "platforms": [
+        "iOS",
+        "macOS"
+      ],
       "verifiedAt": "2026-12-04",
       "summary": "Apple-ecosystem tennis video utility for automatic dead-time trimming and streamlined court recording review."
     },
@@ -163,7 +227,10 @@
       "type": "web-platform",
       "pricingModel": "commercial",
       "license": "Proprietary",
-      "platforms": ["Web", "Mobile"],
+      "platforms": [
+        "Web",
+        "Mobile"
+      ],
       "verifiedAt": "2026-12-04",
       "summary": "AI stroke and tactical video analysis platform offering automated shot breakdown and biomechanics metrics for players and coaches."
     },
@@ -175,7 +242,10 @@
       "type": "web-platform",
       "pricingModel": "commercial",
       "license": "Proprietary",
-      "platforms": ["Web", "Facility Cameras"],
+      "platforms": [
+        "Web",
+        "Facility Cameras"
+      ],
       "verifiedAt": "2026-12-04",
       "summary": "Automated multi-camera court recording, live streaming, and highlight compilation platform adopted by clubs and college programs."
     },
@@ -187,7 +257,11 @@
       "type": "desktop-tool",
       "pricingModel": "commercial",
       "license": "Proprietary",
-      "platforms": ["Windows", "iOS", "Web"],
+      "platforms": [
+        "Windows",
+        "iOS",
+        "Web"
+      ],
       "verifiedAt": "2026-12-04",
       "summary": "Pro video analysis and live match-tagging suite used by academies and federations for synchronized stroke comparison and tactical playlists."
     },
@@ -199,7 +273,9 @@
       "type": "desktop-tool",
       "pricingModel": "open-source",
       "license": "GPL-2.0",
-      "platforms": ["Windows"],
+      "platforms": [
+        "Windows"
+      ],
       "verifiedAt": "2026-12-04",
       "summary": "Free open-source 2D sports motion-analysis application featuring frame-by-frame playback, angle protractors, chronometers, and trajectory tracking."
     },
@@ -211,7 +287,9 @@
       "type": "web-platform",
       "pricingModel": "commercial",
       "license": "Proprietary",
-      "platforms": ["Web"],
+      "platforms": [
+        "Web"
+      ],
       "verifiedAt": "2026-12-04",
       "summary": "Tournament and collegiate match video charting and tactical intelligence platform delivering point-by-point playlists and opponent tendencies."
     },
@@ -223,7 +301,10 @@
       "type": "mobile-app",
       "pricingModel": "freemium",
       "license": "Proprietary",
-      "platforms": ["iOS", "Web"],
+      "platforms": [
+        "iOS",
+        "Web"
+      ],
       "verifiedAt": "2026-12-04",
       "summary": "Match statistics and charting application helping competitive players and junior parents track unforced errors, serve percentages, and momentum."
     },
@@ -368,8 +449,8 @@
       "pricingModel": "open-source",
       "license": "Unlicense",
       "githubRepo": "ArtLabss/tennis-tracking",
-      "starsSnapshot": 726,
-      "verifiedAt": "2026-12-04",
+      "starsSnapshot": 727,
+      "verifiedAt": "2026-12-07",
       "summary": "Popular open-source monocular Python pipeline combining court keypoint estimation, player detection, TrackNet ball tracking, and bounce logic."
     },
     {
@@ -407,8 +488,8 @@
       "pricingModel": "open-source",
       "license": "Unspecified",
       "githubRepo": "yastrebksv/TrackNet",
-      "starsSnapshot": 259,
-      "verifiedAt": "2026-12-04",
+      "starsSnapshot": 261,
+      "verifiedAt": "2026-12-07",
       "summary": "Clean PyTorch TrackNet implementation and bounce classifier training setup tailored for monocular tennis broadcast footage."
     },
     {
@@ -538,8 +619,8 @@
       "pricingModel": "open-source",
       "license": "CC-BY-NC-SA / Community",
       "githubRepo": "JeffSackmann/tennis_MatchChartingProject",
-      "starsSnapshot": 462,
-      "verifiedAt": "2026-12-04",
+      "starsSnapshot": 464,
+      "verifiedAt": "2026-12-07",
       "summary": "Largest crowdsourced pro tennis shot-by-shot dataset detailing serve placement, shot types, court direction, net approaches, and error coding."
     },
     {
@@ -551,8 +632,8 @@
       "pricingModel": "open-source",
       "license": "Unspecified",
       "githubRepo": "serve-and-volley/atp-world-tour-tennis-data",
-      "starsSnapshot": 222,
-      "verifiedAt": "2026-12-04",
+      "starsSnapshot": 221,
+      "verifiedAt": "2026-12-07",
       "summary": "Historical Python collection scripts and structured CSV statistics scraped across ATP World Tour tournaments, rankings, and match stats."
     },
     {
@@ -577,9 +658,9 @@
       "pricingModel": "open-source",
       "license": "Academic Research",
       "githubRepo": "THETIS-dataset/dataset",
-      "starsSnapshot": 67,
+      "starsSnapshot": 68,
       "year": 2013,
-      "verifiedAt": "2026-12-04",
+      "verifiedAt": "2026-12-07",
       "summary": "Three-dimensional Tennis Shots benchmark offering RGB, depth, silhouette masks, and 2D/3D skeletons across 12 shot classes and 55 players."
     },
     {
