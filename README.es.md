@@ -100,19 +100,19 @@ Repositorios verificados en GitHub para TrackNet, WASB-SBDT, calibración de lí
 
 | Recurso | Tipo | Acceso / Licencia | Stars / ID | Resumen verificado |
 | :--- | :--- | :--- | :--- | :--- |
-| [ArtLabss/tennis-tracking](https://github.com/ArtLabss/tennis-tracking) | `cv-pipeline` | open-source · Unlicense | 727★ | Popular open-source monocular Python pipeline combining court keypoint estimation, player detection, TrackNet ball tracking, and bounce logic. |
-| [nv-tlabs/vid2player3d](https://github.com/nv-tlabs/vid2player3d) | `cv-pipeline` | open-source · Custom / Research | 349★ | NVIDIA and Stanford official implementation learning physically simulated 3D tennis skills and rally policies from broadcast match videos. |
-| [qaz812345/TrackNetV3](https://github.com/qaz812345/TrackNetV3) | `cv-model` | open-source · MIT-style / Custom | 342★ | Official TrackNetV3 implementation adding estimated background frames, mixup augmentations, and trajectory rectification for occluded sports balls. |
-| [yastrebksv/TrackNet](https://github.com/yastrebksv/TrackNet) | `cv-model` | open-source · Unspecified | 261★ | Clean PyTorch TrackNet implementation and bounce classifier training setup tailored for monocular tennis broadcast footage. |
-| [nttcom/WASB-SBDT](https://github.com/nttcom/WASB-SBDT) | `cv-model` | open-source · MIT | 213★ | Official BMVC 2023 Widely Applicable Strong Baseline for Sports Ball Detection and Tracking, benchmarked across tennis and four additional sports. |
+| [ArtLabss/tennis-tracking](https://github.com/ArtLabss/tennis-tracking) | `cv-pipeline` | open-source · Unlicense | 729★ | Popular open-source monocular Python pipeline combining court keypoint estimation, player detection, TrackNet ball tracking, and bounce logic. |
+| [nv-tlabs/vid2player3d](https://github.com/nv-tlabs/vid2player3d) | `cv-pipeline` | open-source · Custom / Research | 350★ | NVIDIA and Stanford official implementation learning physically simulated 3D tennis skills and rally policies from broadcast match videos. |
+| [qaz812345/TrackNetV3](https://github.com/qaz812345/TrackNetV3) | `cv-model` | open-source · MIT-style / Custom | 345★ | Official TrackNetV3 implementation adding estimated background frames, mixup augmentations, and trajectory rectification for occluded sports balls. |
+| [yastrebksv/TrackNet](https://github.com/yastrebksv/TrackNet) | `cv-model` | open-source · Unspecified | 262★ | Clean PyTorch TrackNet implementation and bounce classifier training setup tailored for monocular tennis broadcast footage. |
+| [nttcom/WASB-SBDT](https://github.com/nttcom/WASB-SBDT) | `cv-model` | open-source · MIT | 216★ | Official BMVC 2023 Widely Applicable Strong Baseline for Sports Ball Detection and Tracking, benchmarked across tennis and four additional sports. |
 | [alenzenx/TrackNetV3](https://github.com/alenzenx/TrackNetV3) | `cv-model` | open-source · MIT | 166★ | Attention-augmented TrackNet architecture exploring CBAM attention blocks and multi-frame fusion on high-speed ball tracking benchmarks. |
-| [TrackNetV4/TrackNetV4](https://github.com/TrackNetV4/TrackNetV4) | `cv-model` | open-source · MIT | 119★ | Official TrackNetV4 codebase introducing learnable motion attention maps fusion to improve tiny fast-moving ball localization under motion blur. |
+| [TrackNetV4/TrackNetV4](https://github.com/TrackNetV4/TrackNetV4) | `cv-model` | open-source · MIT | 120★ | Official TrackNetV4 codebase introducing learnable motion attention maps fusion to improve tiny fast-moving ball localization under motion blur. |
 | [MaximeBataille/tennis_tracking](https://github.com/MaximeBataille/tennis_tracking) | `cv-pipeline` | open-source · Unspecified | 119★ | Modular computer-vision tennis pipeline combining player detection, court line fitting, TrackNet ball heatmaps, and minimap projection. |
 | [ameynarwadkar/Tennis-Analysis-System](https://github.com/ameynarwadkar/Tennis-Analysis-System) | `cv-pipeline` | open-source · Apache-2.0 | 96★ | End-to-end YOLOv8 player tracker, fine-tuned ball detector, and ResNet50 court keypoint regressor computing speeds and mini-court maps. |
 | [HarshTomar1234/Tennis-Vision](https://github.com/HarshTomar1234/Tennis-Vision) | `cv-pipeline` | open-source · MIT | 92★ | MIT-licensed computer-vision match analyzer detecting court boundaries, player motion, ball speed, and annotated broadcast overlays. |
 | [gchlebus/tennis-court-detection](https://github.com/gchlebus/tennis-court-detection) | `cv-model` | open-source · BSD-3-Clause | 65★ | Classical geometric computer-vision algorithm for fully automatic tennis court line segmentation, Hough candidates, and homography fitting. |
-| [AnInsomniacy/tracknet-series-pytorch](https://github.com/AnInsomniacy/tracknet-series-pytorch) | `cv-model` | open-source · Unspecified | 42★ | Unified PyTorch repository packaging multiple TrackNet family variants and pretrained weights for small fast sports object inference. |
-| [philippdubach/tennis-vision](https://github.com/philippdubach/tennis-vision) | `cv-pipeline` | open-source · MIT | 13★ | Broadcast tennis pipeline pairing F3ED shot event detection with scoreboard OCR and score-delta reconciliation to recover aces and faults. |
+| [AnInsomniacy/tracknet-series-pytorch](https://github.com/AnInsomniacy/tracknet-series-pytorch) | `cv-model` | open-source · Unspecified | 43★ | Unified PyTorch repository packaging multiple TrackNet family variants and pretrained weights for small fast sports object inference. |
+| [philippdubach/tennis-vision](https://github.com/philippdubach/tennis-vision) | `cv-pipeline` | open-source · MIT | 12★ | Broadcast tennis pipeline pairing F3ED shot event detection with scoreboard OCR and score-delta reconciliation to recover aces and faults. |
 
 <a id="datasets"></a>
 
@@ -122,13 +122,13 @@ Registros golpe a golpe profesionales (Match Charting), capturas 3D THETIS, Tenn
 
 | Recurso | Tipo | Acceso / Licencia | Stars / ID | Resumen verificado |
 | :--- | :--- | :--- | :--- | :--- |
-| [JeffSackmann/tennis_MatchChartingProject](https://github.com/JeffSackmann/tennis_MatchChartingProject) | `dataset` | open-source · CC-BY-NC-SA / Community | 464★ | Largest crowdsourced pro tennis shot-by-shot dataset detailing serve placement, shot types, court direction, net approaches, and error coding. |
+| [JeffSackmann/tennis_MatchChartingProject](https://github.com/JeffSackmann/tennis_MatchChartingProject) | `dataset` | open-source · CC-BY-NC-SA / Community | 466★ | Largest crowdsourced pro tennis shot-by-shot dataset detailing serve placement, shot types, court direction, net approaches, and error coding. |
 | [serve-and-volley/atp-world-tour-tennis-data](https://github.com/serve-and-volley/atp-world-tour-tennis-data) | `dataset` | open-source · Unspecified | 221★ | Historical Python collection scripts and structured CSV statistics scraped across ATP World Tour tournaments, rankings, and match stats. |
 | [TenniSet (HaydenFaulkner/Tennis)](https://github.com/HaydenFaulkner/Tennis) | `dataset` | open-source · MIT | 146★ | Annotated Olympic broadcast tennis video dataset featuring fine-grained temporal event tags, action labels, and player spatial benchmarks. |
 | [THETIS-dataset/dataset](https://github.com/THETIS-dataset/dataset) | `dataset` | open-source · Academic Research | 68★ | Three-dimensional Tennis Shots benchmark offering RGB, depth, silhouette masks, and 2D/3D skeletons across 12 shot classes and 55 players. |
 | [F3Set/F3Set](https://github.com/F3Set/F3Set) | `benchmark` | open-source · Academic Research | 24★ | ICLR 2025 fine-grained video event detection benchmark and F3ED baseline centered on fast, frequent rally action sequences including f3set-tennis. |
 | [jdpulgarin/Tennis-MoCap](https://github.com/jdpulgarin/Tennis-MoCap) | `dataset` | open-source · Custom Research | 13★ | 3D optical motion-capture stroke dataset collected from 17 competitive tennis players for kinematic comparison and stroke modeling. |
-| [David-dsv/tennis-bounce-hit-benchmark](https://github.com/David-dsv/tennis-bounce-hit-benchmark) | `benchmark` | open-source · CC-BY-4.0 / MIT | 1★ | Frame-exact monocular joint bounce and hit benchmark covering 345 labeled events across 8 tennis clips for strict contact-frame evaluation. |
+| [David-dsv/tennis-bounce-hit-benchmark](https://github.com/David-dsv/tennis-bounce-hit-benchmark) | `benchmark` | open-source · CC-BY-4.0 / MIT | 2★ | Frame-exact monocular joint bounce and hit benchmark covering 345 labeled events across 8 tennis clips for strict contact-frame evaluation. |
 
 <a id="papers"></a>
 
