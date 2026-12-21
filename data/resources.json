@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-21",
   "categories": [
     {
       "id": "consumer-apps",
@@ -449,8 +449,8 @@
       "pricingModel": "open-source",
       "license": "Unlicense",
       "githubRepo": "ArtLabss/tennis-tracking",
-      "starsSnapshot": 729,
-      "verifiedAt": "2026-12-14",
+      "starsSnapshot": 730,
+      "verifiedAt": "2026-12-21",
       "summary": "Popular open-source monocular Python pipeline combining court keypoint estimation, player detection, TrackNet ball tracking, and bounce logic."
     },
     {
@@ -475,8 +475,8 @@
       "pricingModel": "open-source",
       "license": "MIT-style / Custom",
       "githubRepo": "qaz812345/TrackNetV3",
-      "starsSnapshot": 345,
-      "verifiedAt": "2026-12-14",
+      "starsSnapshot": 347,
+      "verifiedAt": "2026-12-21",
       "summary": "Official TrackNetV3 implementation adding estimated background frames, mixup augmentations, and trajectory rectification for occluded sports balls."
     },
     {
@@ -501,9 +501,9 @@
       "pricingModel": "open-source",
       "license": "MIT",
       "githubRepo": "nttcom/WASB-SBDT",
-      "starsSnapshot": 216,
+      "starsSnapshot": 220,
       "year": 2023,
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-21",
       "summary": "Official BMVC 2023 Widely Applicable Strong Baseline for Sports Ball Detection and Tracking, benchmarked across tennis and four additional sports."
     },
     {
@@ -515,8 +515,8 @@
       "pricingModel": "open-source",
       "license": "MIT",
       "githubRepo": "alenzenx/TrackNetV3",
-      "starsSnapshot": 166,
-      "verifiedAt": "2026-12-04",
+      "starsSnapshot": 165,
+      "verifiedAt": "2026-12-21",
       "summary": "Attention-augmented TrackNet architecture exploring CBAM attention blocks and multi-frame fusion on high-speed ball tracking benchmarks."
     },
     {
@@ -528,8 +528,8 @@
       "pricingModel": "open-source",
       "license": "MIT",
       "githubRepo": "TrackNetV4/TrackNetV4",
-      "starsSnapshot": 120,
-      "verifiedAt": "2026-12-14",
+      "starsSnapshot": 122,
+      "verifiedAt": "2026-12-21",
       "summary": "Official TrackNetV4 codebase introducing learnable motion attention maps fusion to improve tiny fast-moving ball localization under motion blur."
     },
     {
@@ -567,8 +567,8 @@
       "pricingModel": "open-source",
       "license": "MIT",
       "githubRepo": "HarshTomar1234/Tennis-Vision",
-      "starsSnapshot": 92,
-      "verifiedAt": "2026-12-04",
+      "starsSnapshot": 95,
+      "verifiedAt": "2026-12-21",
       "summary": "MIT-licensed computer-vision match analyzer detecting court boundaries, player motion, ball speed, and annotated broadcast overlays."
     },
     {
@@ -593,8 +593,8 @@
       "pricingModel": "open-source",
       "license": "Unspecified",
       "githubRepo": "AnInsomniacy/tracknet-series-pytorch",
-      "starsSnapshot": 43,
-      "verifiedAt": "2026-12-14",
+      "starsSnapshot": 44,
+      "verifiedAt": "2026-12-21",
       "summary": "Unified PyTorch repository packaging multiple TrackNet family variants and pretrained weights for small fast sports object inference."
     },
     {
@@ -606,8 +606,8 @@
       "pricingModel": "open-source",
       "license": "MIT",
       "githubRepo": "philippdubach/tennis-vision",
-      "starsSnapshot": 12,
-      "verifiedAt": "2026-12-14",
+      "starsSnapshot": 13,
+      "verifiedAt": "2026-12-21",
       "summary": "Broadcast tennis pipeline pairing F3ED shot event detection with scoreboard OCR and score-delta reconciliation to recover aces and faults."
     },
     {
@@ -619,8 +619,8 @@
       "pricingModel": "open-source",
       "license": "CC-BY-NC-SA / Community",
       "githubRepo": "JeffSackmann/tennis_MatchChartingProject",
-      "starsSnapshot": 466,
-      "verifiedAt": "2026-12-14",
+      "starsSnapshot": 470,
+      "verifiedAt": "2026-12-21",
       "summary": "Largest crowdsourced pro tennis shot-by-shot dataset detailing serve placement, shot types, court direction, net approaches, and error coding."
     },
     {
