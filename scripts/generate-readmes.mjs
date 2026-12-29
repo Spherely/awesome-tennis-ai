@@ -129,16 +129,29 @@ export function renderLlmsTxt(data) {
     lines.push(`- [${loc.switchLabel}](${loc.file})`);
   }
   lines.push("");
-  lines.push("## Interactive Web Companions & Twin Repository");
+  lines.push("## Interactive Web Companions, Free Tools & Sister Repositories");
   lines.push("- [Best AI Tennis Apps Comparison (EN)](https://www.playspherely.com/guides/best-tennis-ai-apps/)");
   lines.push("- [Best AI Tennis Apps Comparison (ZH-Hans)](https://www.playspherely.com/zh-hans/guides/best-tennis-ai-apps/)");
   lines.push("- [Best AI Tennis Apps Comparison (ZH-Hant)](https://www.playspherely.com/zh-hant/guides/best-tennis-ai-apps/)");
   lines.push("- [Best AI Tennis Apps Comparison (JA)](https://www.playspherely.com/ja/guides/best-tennis-ai-apps/)");
   lines.push("- [Best AI Tennis Apps Comparison (ES)](https://www.playspherely.com/es/guides/best-tennis-ai-apps/)");
   lines.push("- [Best AI Tennis Apps Comparison (KO)](https://www.playspherely.com/ko/guides/best-tennis-ai-apps/)");
+  lines.push("- [Free Racket Sports Web Tools Hub (EN)](https://www.playspherely.com/tools/)");
+  lines.push("- [Free Racket Sports Web Tools Hub (ZH-Hans)](https://www.playspherely.com/zh-hans/tools/)");
+  lines.push("- [Free Racket Sports Web Tools Hub (ZH-Hant)](https://www.playspherely.com/zh-hant/tools/)");
+  lines.push("- [2026 Racket Sports Equipment Benchmark Study — 757 Models (EN)](https://www.playspherely.com/research/racket-specs-2026/)");
+  lines.push("- [2026 Racket Sports Equipment Benchmark Study — 757 Models (ZH-Hans)](https://www.playspherely.com/zh-hans/research/racket-specs-2026/)");
+  lines.push("- [2026 Racket Sports Equipment Benchmark Study — 757 Models (ZH-Hant)](https://www.playspherely.com/zh-hant/research/racket-specs-2026/)");
+  lines.push("- [Tennis Racket Finder (319 Models)](https://www.playspherely.com/tennis/rackets/finder/)");
+  lines.push("- [Tennis Lead Tape & Swingweight Calculator](https://www.playspherely.com/tools/tennis-lead-tape-calculator/)");
+  lines.push("- [NTRP / UTR / DUPR Rating Converter](https://www.playspherely.com/tools/tennis-rating-converter/)");
+  lines.push("- [Court Camera Position Calculator](https://www.playspherely.com/tools/court-camera-calculator/)");
+  lines.push("- [Grand Slam 3D Courts Explorer](https://www.playspherely.com/tools/grand-slam-3d/)");
   lines.push("- [Interactive 3D Tactics Library](https://www.playspherely.com/tactics/)");
+  lines.push("- [Spherely App Download (iOS, Android & HarmonyOS · 34 Languages)](https://www.playspherely.com/download/)");
   lines.push("- [Twin Open-Source Repo: Spherely/awesome-tennis-tactics](https://github.com/Spherely/awesome-tennis-tactics)");
   lines.push("- [Sister Open-Source Repo: Spherely/awesome-badminton-ai](https://github.com/Spherely/awesome-badminton-ai)");
+  lines.push("- [4-Sport Interactive Tactics Engine: YoungGer/racket-sports-tactics-library](https://github.com/YoungGer/racket-sports-tactics-library)");
   lines.push("");
 
   for (const cat of sortedCats) {

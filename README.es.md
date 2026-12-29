@@ -4,7 +4,7 @@
 
 > Índice curado y verificado sobre fuentes primarias de IA en tenis: apps para jugadores y entrenadores, pistas inteligentes, lanzapelotas con IA, visión por computador open-source, datasets y papers clave.
 
-**Fecha de verificación: 2026-12-04 · Solo fuentes primarias · CC BY 4.0 (Datos/Docs) / MIT (Código, Schema y Skill)**
+**Fecha de verificación: 2026-12-30 · Solo fuentes primarias · CC BY 4.0 (Datos/Docs) / MIT (Código, Schema y Skill)**
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · **Español** · [한국어](README.ko.md)
 
@@ -25,13 +25,18 @@
 - [Guía de Datasets Abiertos y Benchmarks](docs/open-datasets-and-evaluation-benchmarks.md)
 - [Skill para Agentes de IA (tennis-ai-researcher)](skills/tennis-ai-researcher/SKILL.md)
 
-## Recursos Interactivos Spherely y Repositorio Hermano
+## Herramientas Web Gratuitas, Estudio 2026 y Repositorios Hermanos
 
 - [Comparativa de Apps de Tenis con IA (playspherely.com)](https://www.playspherely.com/es/guides/best-tennis-ai-apps/)
 - [Pizarra Táctica Interactiva en 3D (playspherely.com)](https://www.playspherely.com/es/tactics/)
+- [Suite Gratuita de Herramientas Web (35+ calculadoras y marcadores)](https://www.playspherely.com/tools/)
+- [Estudio de Datos de Material 2026 (757 modelos: 319 raquetas de tenis)](https://www.playspherely.com/research/racket-specs-2026/)
+- [Calculadora de Cinta de Plomo y Swingweight](https://www.playspherely.com/tools/tennis-lead-tape-calculator/)
+- [Calculadora de Posición de Cámara en Pista](https://www.playspherely.com/tools/court-camera-calculator/)
 - [Repositorio hermano: Spherely/awesome-tennis-tactics](https://github.com/Spherely/awesome-tennis-tactics)
-- [Repositorio hermano: Spherely/awesome-badminton-ai (65 recursos)](https://github.com/Spherely/awesome-badminton-ai)
-- [Resumen de Tenis con IA en Spherely](https://www.playspherely.com/es/tennis/)
+- [Repositorio hermano: Spherely/awesome-badminton-ai (66 recursos)](https://github.com/Spherely/awesome-badminton-ai)
+- [Motor Táctico 2D/3D (4 Deportes): YoungGer/racket-sports-tactics-library](https://github.com/YoungGer/racket-sports-tactics-library)
+- [Resumen de Tenis con IA en Spherely (iOS / Android / HarmonyOS · 34 idiomas)](https://www.playspherely.com/es/tennis/)
 
 ---
 
@@ -43,7 +48,7 @@ Herramientas móviles, web y de escritorio para edición automática de rallies,
 
 | Recurso | Tipo | Acceso / Licencia | Stars / ID | Resumen verificado |
 | :--- | :--- | :--- | :--- | :--- |
-| [Spherely](https://www.playspherely.com/tennis/ai-coach/) | `mobile-app` | freemium · Proprietary | — | Cross-platform mobile app for automatic dead-time rally editing, AI stroke technique feedback, match logging, and 3D tactics companion drills. |
+| [Spherely](https://www.playspherely.com/tennis/ai-coach/) | `mobile-app` | freemium · Proprietary | — | Cross-platform iOS, Android, and HarmonyOS app (34 languages) for AI rally auto-editing, stroke coaching, 3D tactics, and free web gear calculators. |
 | [SwingVision](https://swing.vision/) | `mobile-app` | freemium · Proprietary | — | Single-camera mobile AI match tracker providing real-time line challenges, automated video highlights, shot speed estimation, and bounce heatmaps. |
 | [AceCue](https://acecue.app/) | `mobile-app` | freemium · Proprietary | — | Mobile AI tennis coaching app focusing on 10-point stroke scoring, swing checkpoint diagnostics, and corrective practice drills from short clips. |
 | [FormCourt](https://formcourt.com/) | `mobile-app` | freemium · Proprietary | — | On-device iPhone biomechanical stroke analyzer evaluating 31 technique checkpoints across serves and groundstrokes without uploading raw video. |

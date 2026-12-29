@@ -4,7 +4,7 @@
 
 > Source-verified open registry of Tennis AI: consumer coaching apps, smart courts, AI ball machines, open-source computer vision models, datasets, and landmark papers.
 
-**Verified Snapshot: 2026-12-04 · Primary Sources Only · CC BY 4.0 (Data & Docs) / MIT (Code, Schema & Skill)**
+**Verified Snapshot: 2026-12-30 · Primary Sources Only · CC BY 4.0 (Data & Docs) / MIT (Code, Schema & Skill)**
 
 **English** · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [Español](README.es.md) · [한국어](README.ko.md)
 
@@ -25,13 +25,19 @@
 - [Open Tennis Datasets & Benchmarks Guide](docs/open-datasets-and-evaluation-benchmarks.md)
 - [AI Agent Lookup Skill (tennis-ai-researcher)](skills/tennis-ai-researcher/SKILL.md)
 
-## Interactive Companions & Twin Open-Source Library
+## Interactive Companions, Free Web Tools & Sister Open-Source Repos
 
 - [Best AI Tennis Apps Guide (playspherely.com)](https://www.playspherely.com/guides/best-tennis-ai-apps/)
 - [Interactive 3D Tennis Tactics Library (playspherely.com)](https://www.playspherely.com/tactics/)
-- [Twin Repository: Spherely/awesome-tennis-tactics](https://github.com/Spherely/awesome-tennis-tactics)
-- [Sister Repository: Spherely/awesome-badminton-ai (65 Verified Resources)](https://github.com/Spherely/awesome-badminton-ai)
-- [Spherely Tennis AI Coach Overview](https://www.playspherely.com/tennis/ai-coach/)
+- [Free Racket Sports Web Tools Hub — 35+ Browser Calculators & Scoreboards](https://www.playspherely.com/tools/)
+- [2026 Racket Sports Equipment Benchmark Study (757 Models: 319 Tennis Frames)](https://www.playspherely.com/research/racket-specs-2026/)
+- [Tennis Racket Finder (319 Frames), Lead Tape Calculator & Court Camera Setup](https://www.playspherely.com/tennis/rackets/finder/)
+- [NTRP / UTR / DUPR Converter & Lead Tape Swingweight Lab](https://www.playspherely.com/tools/tennis-lead-tape-calculator/)
+- [Single-Phone Court Camera Position Calculator](https://www.playspherely.com/tools/court-camera-calculator/)
+- [Twin Repository: Spherely/awesome-tennis-tactics (20 Verified Tactics)](https://github.com/Spherely/awesome-tennis-tactics)
+- [Sister Repository: Spherely/awesome-badminton-ai (66 Verified Resources)](https://github.com/Spherely/awesome-badminton-ai)
+- [Interactive 4-Sport Tactics Engine: YoungGer/racket-sports-tactics-library](https://github.com/YoungGer/racket-sports-tactics-library)
+- [Spherely Tennis AI Coach — iOS, Android & HarmonyOS (34 Languages)](https://www.playspherely.com/tennis/ai-coach/)
 
 ---
 
@@ -43,7 +49,7 @@ Mobile, desktop, and web tools for rally auto-editing, stroke biomechanics scori
 
 | Resource | Type | Access / License | Stars / ID | Verified Summary |
 | :--- | :--- | :--- | :--- | :--- |
-| [Spherely](https://www.playspherely.com/tennis/ai-coach/) | `mobile-app` | freemium · Proprietary | — | Cross-platform mobile app for automatic dead-time rally editing, AI stroke technique feedback, match logging, and 3D tactics companion drills. |
+| [Spherely](https://www.playspherely.com/tennis/ai-coach/) | `mobile-app` | freemium · Proprietary | — | Cross-platform iOS, Android, and HarmonyOS app (34 languages) for AI rally auto-editing, stroke coaching, 3D tactics, and free web gear calculators. |
 | [SwingVision](https://swing.vision/) | `mobile-app` | freemium · Proprietary | — | Single-camera mobile AI match tracker providing real-time line challenges, automated video highlights, shot speed estimation, and bounce heatmaps. |
 | [AceCue](https://acecue.app/) | `mobile-app` | freemium · Proprietary | — | Mobile AI tennis coaching app focusing on 10-point stroke scoring, swing checkpoint diagnostics, and corrective practice drills from short clips. |
 | [FormCourt](https://formcourt.com/) | `mobile-app` | freemium · Proprietary | — | On-device iPhone biomechanical stroke analyzer evaluating 31 technique checkpoints across serves and groundstrokes without uploading raw video. |

@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-30",
   "categories": [
     {
       "id": "consumer-apps",
@@ -49,10 +49,11 @@
       "license": "Proprietary",
       "platforms": [
         "iOS",
-        "Android"
+        "Android",
+        "HarmonyOS"
       ],
-      "verifiedAt": "2026-12-04",
-      "summary": "Cross-platform mobile app for automatic dead-time rally editing, AI stroke technique feedback, match logging, and 3D tactics companion drills."
+      "verifiedAt": "2026-12-30",
+      "summary": "Cross-platform iOS, Android, and HarmonyOS app (34 languages) for AI rally auto-editing, stroke coaching, 3D tactics, and free web gear calculators."
     },
     {
       "id": "swingvision",

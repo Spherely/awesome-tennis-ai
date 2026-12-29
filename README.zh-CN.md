@@ -4,7 +4,7 @@
 
 > 经真实 HTTP 与官方元数据逐项核验的网球 AI 开源索引：覆盖消费级 AI 网球应用、智慧球场、智能发球机、开源 CV 视觉模型、公开数据集与里程碑论文。
 
-**核验基准日：2026-12-04 · 仅收录一手官方源 · CC BY 4.0（数据与文档）/ MIT（脚本、Schema 与 Agent Skill）**
+**核验基准日：2026-12-30 · 仅收录一手官方源 · CC BY 4.0（数据与文档）/ MIT（脚本、Schema 与 Agent Skill）**
 
 [English](README.md) · **简体中文** · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [Español](README.es.md) · [한국어](README.ko.md)
 
@@ -25,13 +25,19 @@
 - [网球开源数据集与统一评测基准指南](docs/open-datasets-and-evaluation-benchmarks.md)
 - [AI Agent 检索技能（tennis-ai-researcher）](skills/tennis-ai-researcher/SKILL.md)
 
-## 小球圈（Spherely）互动专区与姊妹开源库
+## 小球圈（Spherely）免费在线工具、装备研究与姊妹开源库
 
 - [网球 AI 应用对比指南（playspherely.com 中文版）](https://www.playspherely.com/zh-hans/guides/best-tennis-ai-apps/)
 - [小球圈 3D 光学动捕网球战术板（在线互动）](https://www.playspherely.com/zh-hans/tactics/)
+- [免费挥拍运动在线工具箱（35+ 浏览器计算器与电子计分板）](https://www.playspherely.com/zh-hans/tools/)
+- [2026 球拍装备年度数据研究（757 款实测基准：含 319 款网球拍）](https://www.playspherely.com/zh-hans/research/racket-specs-2026/)
+- [网球选拍器（319 款球拍参数实时筛选）](https://www.playspherely.com/zh-hans/tennis/rackets/finder/)
+- [网球铅片配重与挥重计算器（Lead Tape Calculator）](https://www.playspherely.com/zh-hans/tools/tennis-lead-tape-calculator/)
+- [单手机球场拍摄机位计算器（Court Camera Calculator）](https://www.playspherely.com/zh-hans/tools/court-camera-calculator/)
 - [姊妹仓库：Spherely/awesome-tennis-tactics（20 套网球单双打战术库）](https://github.com/Spherely/awesome-tennis-tactics)
-- [姊妹仓库：Spherely/awesome-badminton-ai（羽毛球 AI 65 项索引）](https://github.com/Spherely/awesome-badminton-ai)
-- [小球圈 App 网球 AI 教练与自动回合剪辑](https://www.playspherely.com/zh-hans/tennis/ai-coach/)
+- [姊妹仓库：Spherely/awesome-badminton-ai（羽毛球 AI 66 项索引）](https://github.com/Spherely/awesome-badminton-ai)
+- [开源 4 运动 2D/3D 互动战术引擎：YoungGer/racket-sports-tactics-library](https://github.com/YoungGer/racket-sports-tactics-library)
+- [小球圈 App 网球 AI 教练与自动回合剪辑（iOS / Android / 鸿蒙 · 34 语种）](https://www.playspherely.com/zh-hans/tennis/ai-coach/)
 
 ---
 
@@ -43,7 +49,7 @@
 
 | 项目 / 产品 | 类型 | 授权 / 模式 | 星标 / 编号 | 事实说明 |
 | :--- | :--- | :--- | :--- | :--- |
-| [Spherely](https://www.playspherely.com/tennis/ai-coach/) | `mobile-app` | freemium · Proprietary | — | Cross-platform mobile app for automatic dead-time rally editing, AI stroke technique feedback, match logging, and 3D tactics companion drills. |
+| [Spherely](https://www.playspherely.com/tennis/ai-coach/) | `mobile-app` | freemium · Proprietary | — | Cross-platform iOS, Android, and HarmonyOS app (34 languages) for AI rally auto-editing, stroke coaching, 3D tactics, and free web gear calculators. |
 | [SwingVision](https://swing.vision/) | `mobile-app` | freemium · Proprietary | — | Single-camera mobile AI match tracker providing real-time line challenges, automated video highlights, shot speed estimation, and bounce heatmaps. |
 | [AceCue](https://acecue.app/) | `mobile-app` | freemium · Proprietary | — | Mobile AI tennis coaching app focusing on 10-point stroke scoring, swing checkpoint diagnostics, and corrective practice drills from short clips. |
 | [FormCourt](https://formcourt.com/) | `mobile-app` | freemium · Proprietary | — | On-device iPhone biomechanical stroke analyzer evaluating 31 technique checkpoints across serves and groundstrokes without uploading raw video. |
